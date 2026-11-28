@@ -312,7 +312,7 @@ export default function Home() {
       <section className="section shell" id="work">
         <div className="sectionHead"><div><p className="kicker">{t.selectedWork}</p><h2>{t.projectHeading}<br /><span>{t.projectAccent}</span></h2></div><p>{t.projectIntro}</p></div>
         <ProjectCard name="NovaShop" number={1} image="novashop-cover.webp" alt="NovaShop full-stack e-commerce interface" width={1295} height={831} description={t.projectDescription} features={t.features} tags={["React", "TypeScript", "SQLite"]} href="https://github.com/BozemenOfficial/novashop" link={t.viewProject} notes={[{title:t.caseTask,text:t.caseTaskText},{title:t.caseRole,text:t.caseRoleText}]} />
-        <ProjectCard name="Traflume" number={2} image="traflume-preview.jpg" alt={traflume.illustration} width={1903} height={951} description={traflume.description} features={traflume.features} tags={["React", "JavaScript", "CSS", "Vite", "Motion", "Three.js", "Node.js", "SQLite", "Drizzle ORM", "Python", "aiogram"]} href="https://traflume.org" link={traflume.link} />
+        <ProjectCard name="Traflume" number={2} image="traflume-preview.jpg?v=2ebf56d" alt={traflume.illustration} width={1906} height={952} description={traflume.description} features={traflume.features} tags={["React", "JavaScript", "CSS", "Vite", "Motion", "Three.js", "Node.js", "SQLite", "Drizzle ORM", "Python", "aiogram"]} href="https://traflume.org" link={traflume.link} />
       </section>
 
       <section className="skillsSection shell" aria-labelledby="skills-title">
